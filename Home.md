@@ -32,3 +32,21 @@ apiserver: Running
 kubeconfig: Configured
 </pre>
 
+## Download kubctl command and set path 
+### mkdir -p /opt/RND/tekton/ && cd /opt/RND/tekton/ && pwd
+### curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
+<pre>
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   138  100   138    0     0    316      0 --:--:-- --:--:-- --:--:--   317
+100 54.6M  100 54.6M    0     0  8214k      0  0:00:06  0:00:06 --:--:-- 10.0M
+</pre>
+
+### chmod a+x  /opt/RND/tekton/kubectl &&  ls -lrth /opt/RND/tekton/kubectl && cat ~/.bashrc  | grep -i alias && source  ~/.bashrc && kubectl get nodes
+<pre>
+-rwxr-xr-x 1 ashish ashish 55M Mar 19 15:48 /opt/RND/tekton/kubectl
+# User specific aliases and functions
+alias kubectl='/opt/RND/tekton/kubectl'
+NAME       STATUS   ROLES           AGE    VERSION
+minikube   Ready    control-plane   3h6m   v1.32.0
+</pre>
