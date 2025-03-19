@@ -50,3 +50,13 @@ alias kubectl='/opt/RND/tekton/kubectl'
 NAME       STATUS   ROLES           AGE    VERSION
 minikube   Ready    control-plane   3h6m   v1.32.0
 </pre>
+
+# Preparing the Tekton tolling 
+## Download deployment template file ## https://storage.googleapis.com/tekton-releases/pipeline/latest/release.yaml
+### wget https://storage.googleapis.com/tekton-releases/pipeline/latest/release.yaml
+<pre>
+Saving 'release.yaml'
+HTTP response 200  [https://storage.googleapis.com/tekton-releases/pipeline/latest/release.yaml]
+release.yaml         100% [==================================================================================================================================>]  130.43K    --.-KB/s
+                          [Files: 1  Bytes: 130.43K [200.05KB/s] Redirects: 0  Todo: 0  Errors: 0  
+</pre>
